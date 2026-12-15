@@ -10,6 +10,9 @@ Public IPA distribution channel for **k2gram** (iOS) by [Ali Hafez](https://gith
   <a href="https://k2s2.com">
     <img src="https://img.shields.io/badge/Site-k2s2.com-2563EB?style=for-the-badge&logo=safari&logoColor=white&labelColor=161B22" alt="k2s2.com" />
   </a>
+  <a href="https://github.com/ali-hafod/k2gram-releases/discussions/categories/q-a">
+    <img src="https://img.shields.io/badge/Support-Q%26A%20Discussions-0EA5E9?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" alt="Q&A Support" />
+  </a>
 </p>
 
 ## Included Modules
