@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup & General Questions (Q&A)
+    url: https://github.com/ali-hafod/k2gram-releases/discussions/new?category=q-a
+    about: Ask usage or k2-AI setup questions in Q&A Discussions

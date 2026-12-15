@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report a crash or broken feature in k2gram
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: k2gram Version
+      placeholder: e.g. v1.6.1
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS Version & Device
+      placeholder: e.g. iOS 18.2, iPhone 15 Pro
+    validations:
+      required: true
+  - type: dropdown
+    id: signer
+    attributes:
+      label: Signing Method
+      options:
+        - Feather
+        - ESign
+        - AltStore / SideStore
+        - Sideloadly
+        - TrollStore
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: Describe what happened and how to trigger it.
+    validations:
+      required: true
